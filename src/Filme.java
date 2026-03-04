@@ -2,7 +2,15 @@ public class Filme {
 
     private String titulo;
     private double avaliacao;
+    private int totalAvaliacoes;
     private int duracaoMinutos;
+
+    public int getTotalAvaliacoes() {
+        return totalAvaliacoes;
+    }
+    public void setTotalAvaliacoes(int totalAvaliacoes) {
+        this.totalAvaliacoes = totalAvaliacoes;
+    }
 
     public String getTitulo() {
         return titulo;
@@ -33,6 +41,18 @@ public class Filme {
         System.out.println("Avaliacao: " + this.avaliacao);
         System.out.println("Duracao minutos: " + this.duracaoMinutos);
     }
+
+    void avalia(double nota){
+        avaliacao += nota;
+        totalAvaliacoes++;
+    }
+
+    double mediaAvaliacoes(){
+        return avaliacao/totalAvaliacoes;
+    }
+
+
+
 
 
 

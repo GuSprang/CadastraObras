@@ -8,6 +8,10 @@ public class Main {
         filme.setDuracaoMinutos(5);
 
         filme.exibeFichaTecnica();
+        filme.avalia(5);
+        filme.avalia(5);
+        filme.avalia(5);
+        System.out.println(filme.mediaAvaliacoes());
     }
 
 }
